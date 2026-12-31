@@ -1,0 +1,2 @@
+# royxes-wmphoto
+wmphoto-self
